@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="g" cx="68%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#1C1A22"/>
+      <stop offset="60%" stop-color="#121116"/>
+      <stop offset="100%" stop-color="#0E0D10"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <g fill="none" stroke="#C9A24B" stroke-width="2" opacity="0.85">
+    <circle cx="930" cy="250" r="120"/>
+  </g>
+  <g fill="#C9A24B" opacity="0.9">
+    <path d="M930 150 L990 210 L930 210 Z"/>
+    <path d="M1040 250 L980 310 L980 250 Z"/>
+    <path d="M930 350 L870 290 L930 290 Z"/>
+    <path d="M820 250 L880 190 L880 250 Z"/>
+  </g>
+  <circle cx="930" cy="250" r="22" fill="#F3EFE7"/>
+  <text x="120" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="92" fill="#F3EFE7" letter-spacing="2">Studio Lumière</text>
+  <rect x="122" y="335" width="120" height="2" fill="#C9A24B"/>
+  <text x="122" y="392" font-family="Arial, sans-serif" font-size="27" fill="#A8A199" letter-spacing="6">PHOTOGRAPHIE D'ART &amp; DE COMMANDE · LYON</text>
+  <text x="122" y="470" font-family="Georgia, serif" font-size="34" fill="#E7E1D6" font-style="italic">« La lumière révèle. Nous la capturons. »</text>
+</svg>

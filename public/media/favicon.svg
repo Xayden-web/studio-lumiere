@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0E0D10"/>
+  <g fill="none" stroke="#C9A24B" stroke-width="2.4">
+    <circle cx="32" cy="32" r="16"/>
+  </g>
+  <g fill="#C9A24B" opacity="0.92">
+    <!-- aperture blades, clin d'oeil objectif/lumière -->
+    <path d="M32 18 L40 26 L32 26 Z"/>
+    <path d="M46 32 L38 40 L38 32 Z"/>
+    <path d="M32 46 L24 38 L32 38 Z"/>
+    <path d="M18 32 L26 24 L26 32 Z"/>
+  </g>
+  <circle cx="32" cy="32" r="3.4" fill="#F3EFE7"/>
+</svg>
